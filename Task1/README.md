@@ -125,6 +125,7 @@ it is also used to Deploying React/Vue/Next.js Apps where we automate deployment
 
  Code review-It is important as feedback improves code in github users use pull requests for code review and the suggestions are supposed to be short respectful and meaningful and pr's are raised to give advises too
 they use mainly git commit messages to send feedback and also approve them
+Be specific on your feedback and keep your messages concise
 
 
 
